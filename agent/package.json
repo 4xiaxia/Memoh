@@ -11,7 +11,7 @@
     "@memoh/agent": "workspace:*",
     "@elysiajs/bearer": "^1.4.2",
     "@elysiajs/cors": "^1.4.1",
-    "@modelcontextprotocol/sdk": "^1.25.2",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@mozilla/readability": "^0.6.0",
     "@types/jsdom": "^27.0.0",
     "@types/turndown": "^5.0.6",
